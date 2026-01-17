@@ -17,11 +17,17 @@ public class User {
         this.money += money;
     }
 
+    public void boughtSomething(int money) { this.money -= money; }
+
     public ArrayList<String> getInventory() {
         return inventory;
     }
 
     public void addFishToInventory(String fish) {
         inventory.add(fish);
+    }
+
+    public void clearInventory() {
+        inventory.clear();
     }
 }
